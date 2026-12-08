@@ -6,7 +6,7 @@
 ![Listar Usuários](imgs/usuarios_listar.png.png)
 
 ### Listar Eventos
-![Listar Evwntos](imgs/eventos_listar.png.png)
+![Listar Evwntos](/eventos_listar.png.png)
 
 ### Alterar Usuários
 ![Alterar Usuários](imgs/usuarios_alterar.png.png)
